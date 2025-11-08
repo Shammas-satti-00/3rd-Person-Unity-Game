@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|c:\\users\\786\\downloads\\unity-video-games-main\\unity-video-games-main\\3rd person platform game\\assets\\unity-chan!\\unity-chan! model\\scripts\\thirdpersoncamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|solutionrelative:assets\\unity-chan!\\unity-chan! model\\scripts\\thirdpersoncamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|c:\\users\\786\\downloads\\unity-video-games-main\\unity-video-games-main\\3rd person platform game\\assets\\unity-chan!\\unity-chan! model\\scripts\\unitychancontrolscriptwithrgidbody.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|solutionrelative:assets\\unity-chan!\\unity-chan! model\\scripts\\unitychancontrolscriptwithrgidbody.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|c:\\users\\786\\downloads\\unity-video-games-main\\unity-video-games-main\\3rd person platform game\\assets\\scripts\\platformgripper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\platformgripper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|c:\\users\\786\\downloads\\unity-video-games-main\\unity-video-games-main\\3rd person platform game\\assets\\scripts\\pausegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pausegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|c:\\users\\786\\downloads\\unity-video-games-main\\unity-video-games-main\\3rd person platform game\\assets\\scripts\\levelscripts\\level002.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B893887-33BD-A357-3D27-734B0870569A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelscripts\\level002.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlatformGripper.cs",
+              "DocumentMoniker": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\Scripts\\PlatformGripper.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlatformGripper.cs",
+              "ToolTip": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\Scripts\\PlatformGripper.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlatformGripper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:35:22.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PauseGame.cs",
+              "DocumentMoniker": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\Scripts\\PauseGame.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PauseGame.cs",
+              "ToolTip": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\Scripts\\PauseGame.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PauseGame.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:20:42.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnityChanControlScriptWithRgidBody.cs",
+              "DocumentMoniker": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\unity-chan!\\Unity-chan! Model\\Scripts\\UnityChanControlScriptWithRgidBody.cs",
+              "RelativeDocumentMoniker": "Assets\\unity-chan!\\Unity-chan! Model\\Scripts\\UnityChanControlScriptWithRgidBody.cs",
+              "ToolTip": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\unity-chan!\\Unity-chan! Model\\Scripts\\UnityChanControlScriptWithRgidBody.cs",
+              "RelativeToolTip": "Assets\\unity-chan!\\Unity-chan! Model\\Scripts\\UnityChanControlScriptWithRgidBody.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAIwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:05:06.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ThirdPersonCamera.cs",
+              "DocumentMoniker": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\unity-chan!\\Unity-chan! Model\\Scripts\\ThirdPersonCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\unity-chan!\\Unity-chan! Model\\Scripts\\ThirdPersonCamera.cs",
+              "ToolTip": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\unity-chan!\\Unity-chan! Model\\Scripts\\ThirdPersonCamera.cs",
+              "RelativeToolTip": "Assets\\unity-chan!\\Unity-chan! Model\\Scripts\\ThirdPersonCamera.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAIwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T00:54:16.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Level002.cs",
+              "DocumentMoniker": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\Scripts\\LevelScripts\\Level002.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelScripts\\Level002.cs",
+              "ToolTip": "C:\\Users\\786\\Downloads\\Unity-Video-Games-main\\Unity-Video-Games-main\\3rd Person Platform Game\\Assets\\Scripts\\LevelScripts\\Level002.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelScripts\\Level002.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T22:19:26.152Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
